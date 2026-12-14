@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data, storage, and logs
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+storage/resumes/*
+!storage/resumes/.gitkeep
+storage/generated_documents/*
+!storage/generated_documents/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Frontend (Vite + React)
+frontend-react/node_modules/
+frontend-react/dist/
+*.tsbuildinfo
+npm-debug.log*

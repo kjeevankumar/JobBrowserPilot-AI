@@ -1,0 +1,1 @@
+"""JobPilot AI configuration package."""
